@@ -1,0 +1,29 @@
+{
+  "title": "MerchantGuard Input Schema",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "domains": {
+      "title": "Storefront Domains",
+      "type": "array",
+      "description": "List of e-commerce storefront domains to audit (e.g., example-store.com).",
+      "editor": "stringList",
+      "prefill": ["example-store.com"]
+    },
+    "verifyMx": {
+      "title": "Verify Recipient Email MX",
+      "type": "boolean",
+      "description": "Check MX records for discovered public contact emails to prevent bounces.",
+      "default": true
+    },
+    "maxWorkers": {
+      "title": "Concurrent Workers",
+      "type": "integer",
+      "description": "Maximum concurrent storefront audit threads.",
+      "default": 6,
+      "minimum": 1,
+      "maximum": 12
+    }
+  },
+  "required": ["domains"]
+}

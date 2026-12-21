@@ -1,0 +1,14 @@
+{
+  "pricingEvents": {
+    "domain-audited": {
+      "eventTitle": "Domain Audit Completed",
+      "eventDescription": "Charged once per live e-commerce domain audited (catalog JSON + JSON-LD + SPF/DMARC + MX check).",
+      "eventPriceUsd": 0.05
+    },
+    "remediation-pack-generated": {
+      "eventTitle": "Full Remediation Pack Generated",
+      "eventDescription": "Charged when generating normalized CSV + tailored SPF/DMARC DNS patch output.",
+      "eventPriceUsd": 0.25
+    }
+  }
+}

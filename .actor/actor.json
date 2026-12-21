@@ -1,0 +1,12 @@
+{
+  "actorSpecification": 1,
+  "name": "merchant-guard-auditor",
+  "title": "MerchantGuard: Shopify Catalog, JSON-LD & SPF/DMARC Auditor",
+  "description": "Audits live Shopify/D2C e-commerce domains for Google Merchant Center catalog/feed defects (missing SKUs, $0 prices, inverted compare_at_price, missing images), JSON-LD Product/Offer schema errors, and SPF/DMARC email deliverability leaks. Returns structured JSON + ready-to-import remediation findings.",
+  "version": "1.0",
+  "meta": {
+    "templateId": "python-start"
+  },
+  "input": "./input_schema.json",
+  "dockerfile": "./Dockerfile"
+}
