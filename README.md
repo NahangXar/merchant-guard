@@ -22,6 +22,14 @@ python -m merchant_guard.mcp_server
 python -m unittest discover -s tests -v
 ```
 
+## Agent Skill (Agensi / Claude Code / Codex / Cursor)
+Ready-to-upload `SKILL.md` bundle lives in [`agensi_skill/`](agensi_skill/SKILL.md) (standalone zero-dependency Python wrapper, cross-platform `curl` fallback, audit rubric reference, and Apify store-discovery → batch-audit workflow).
+
+```bash
+# Build, security-scan, and smoke-test dist/merchant-guard-agensi-skill.zip
+python build_agensi_skill.py
+```
+
 ## Commercial Pack Contents (Generated Per Store)
 1. `1_Executive_Revenue_Leak_Audit.md` — Timestamped diagnostic breakdown + raw DNS evidence.
 2. `2_Google_Merchant_And_Catalog_Fix.csv` — Normalized SKUs + fixed `compare_at_price` columns ready for review/import.
